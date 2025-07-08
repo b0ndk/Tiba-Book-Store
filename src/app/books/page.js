@@ -1,5 +1,5 @@
-import Books from "../../pages/Books";
+import BooksPage from "@/components/BooksPage_component";
 
-export default function BooksPage() {
-  return <Books />;
+export default function BooksPageApp() {
+  return <BooksPage />;
 } 

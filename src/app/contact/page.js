@@ -164,7 +164,7 @@ export default function ContactUs() {
               zIndex: 0,
             }}
             animate={{
-              y: [0, -window.innerHeight * 0.7],
+              y: [0, -1000],
               opacity: [b.opacity, 0.1, b.opacity],
             }}
             transition={{

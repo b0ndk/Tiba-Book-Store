@@ -17,7 +17,6 @@ export const metadata = {
   description: "اكتشف عالم الكتب مع مؤسسة طيبة للنشر والتوزيع",
   keywords: "كتب، مكتبة، نشر، توزيع، قراءة، أدب، تعليم",
   authors: [{ name: "مؤسسة طيبة للنشر والتوزيع" }],
-  viewport: "width=device-width, initial-scale=1",
   robots: "index, follow",
   openGraph: {
     title: "مؤسسة طيبة للنشر والتوزيع",
@@ -25,6 +24,11 @@ export const metadata = {
     type: "website",
     locale: "ar_AR",
   },
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }) {
