@@ -35,6 +35,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ar" dir="rtl">
       <head>
+        <meta name="google-site-verification" content="vtbpXv12l5AxtFiSUJDNMn02ykfZFqOWbZzVTkTsvg0" />
         <link rel="icon" type="image/png" href="/assets/logo.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
